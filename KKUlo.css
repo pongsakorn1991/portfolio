@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Jost", sans-serif;
+}
+body {
+    height: 100vh;
+    background-color: rgb(209, 209, 209);
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(172, 41, 41);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 5%;
+    align-items: center;
+    z-index: 100;
+}
+.textdd a {
+    font-size: 20px;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: .5s;
+    color: antiquewhite;
+}
+.textdd a:hover,
+.textdd a.active {
+    color: rgba(0, 134, 52, 0.692);
+    border-color: rgb(255, 0, 0);
+}
+.imgguide {
+    width: 300px;
+    border-radius: 50% 50%;
+    border: 1.5px solid rgb(56, 56, 56);
+}
+.text-data {
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 120px 100px;
+}
+.text-name {
+    justify-items: center;
+    align-items: center;
+    color: rgb(172, 32, 32);
+    -webkit-text-stroke: .2px rgb(148, 26, 26);
+    text-shadow: 5px 5px 6px rgb(255, 255, 255);
+    margin-left: 100px;
+    font-size: 22px;
+    font-family: "Prompt", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+.logo {
+    position: relative;
+    display: flex;
+    width: 100px;
+    align-items: center;
+    justify-content: center;
+}
+.logo:hover,
+.logo.active {
+    width: 130px;
+}
+.contact {
+    padding: 5px 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    border: 2px solid transparent;
+    transition: .5s;
+}
+.contact:hover,
+.contact.active {
+    border-color: rgb(173, 173, 173);
+    color: brown;
+    background-color: rgb(178, 240, 219);
+}
